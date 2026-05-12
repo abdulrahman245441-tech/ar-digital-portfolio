@@ -1,0 +1,204 @@
+<html>
+<head>
+    <title> I love you </title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 2px solid black;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            background-color: black;
+            color: white;
+            border-radius: 5px;
+        }
+
+        input {
+            padding: 5px;
+            margin: 5px;
+        }
+
+        .box {
+            border: 2px solid black;
+            margin: 10px;
+            padding: 10px;
+            background-color: white;
+        }
+    </style>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage(msg) {
+            alert(msg);
+        }
+
+        // Bulb ON/OFF
+        function bulbOn() {
+            document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function bulbOff() {
+            document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+
+        // Calculator
+        function add() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result: " + (a + b);
+        }
+
+        function sub() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result: " + (a - b);
+        }
+
+        function mul() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result: " + (a * b);
+        }
+
+        function div() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result: " + (a / b);
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1> Welcome to my love story </h1>
+    <h2> My name is Abdul Rahman </h2>
+
+    <p> My crush is beautiful girl in the world ❤️ </p>
+
+    <!-- LIST -->
+    <ol>
+        <li>Intro</li>
+        <li>Age</li>
+        <li>About</li>
+    </ol>
+
+    <ul>
+        <li>Beautiful</li>
+        <li>19</li>
+        <li>Intelligent</li>
+    </ul>
+
+    <hr>
+
+    <!-- TABLE -->
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Game</th>
+            <th>Degree</th>
+            <th>University</th>
+        </tr>
+
+        <tr>
+            <td>Abdul Rahman</td>
+            <td>19</td>
+            <td>Football</td>
+            <td>BS(IT)</td>
+            <td>GCUF</td>
+        </tr>
+
+        <tr>
+            <td>Syeda Aliza</td>
+            <td>19</td>
+            <td>Ankh Macholi</td>
+            <td>BS(SE)</td>
+            <td>Comsat</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- LINK -->
+    <a href="https://www.fiverr.com" target="_blank">Visit Fiverr</a>
+
+    <hr>
+
+    <!-- FORM -->
+    <div class="box">
+        <h2>User Form</h2>
+        <form>
+            First Name: <input type="text"><br>
+            Last Name: <input type="text"><br>
+            Email: <input type="email"><br>
+            Password: <input type="password"><br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <!-- SIGNUP FORM (BONUS) -->
+    <div class="box">
+        <h2>Signup Form</h2>
+        <form>
+            Username: <input type="text"><br>
+            Email: <input type="email"><br>
+            Password: <input type="password"><br>
+            Confirm Password: <input type="password"><br>
+            <input type="submit" value="Signup">
+        </form>
+    </div>
+
+    <!-- IMAGE -->
+    <div>
+        <img src="https://via.placeholder.com/300" width="300">
+    </div>
+
+    <hr>
+
+    <!-- BUTTONS -->
+    <button onclick="showMessage('I love you')">Love</button>
+    <button onclick="showMessage('I miss you')">Miss</button>
+
+    <hr>
+
+    <!-- BULB -->
+    <h2>Bulb ON/OFF</h2>
+    <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif" width="100">
+    <br>
+    <button onclick="bulbOn()">ON</button>
+    <button onclick="bulbOff()">OFF</button>
+
+    <hr>
+
+    <!-- CALCULATOR -->
+    <div class="box">
+        <h2>Calculator</h2>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <br>
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Sub</button>
+        <button onclick="mul()">Mul</button>
+        <button onclick="div()">Div</button>
+        <p id="result"></p>
+    </div>
+
+</body>
+</html>

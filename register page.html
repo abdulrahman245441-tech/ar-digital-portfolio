@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#f2f2f2;
+    }
+
+    .container{
+      width:1100px;
+      height:520px;
+      display:flex;
+      background:linear-gradient(to right,#352fb8,#00b7ff);
+      padding:20px;
+    }
+
+    /* LEFT SIDE */
+
+    .left{
+      width:28%;
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .left img{
+      width:90px;
+      margin-bottom:20px;
+    }
+
+    .left h1{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .left p{
+      font-size:28px;
+      line-height:1.5;
+      margin-bottom:40px;
+    }
+
+    .left button{
+      padding:15px 45px;
+      border:none;
+      border-radius:30px;
+      background:white;
+      color:black;
+      font-size:22px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    /* RIGHT SIDE */
+
+    .right{
+      width:72%;
+      background:#f5f5f5;
+      border-top-left-radius:120px;
+      border-bottom-left-radius:120px;
+      padding:70px 80px;
+    }
+
+    .right h2{
+      text-align:center;
+      margin-bottom:50px;
+      font-size:38px;
+      color:#444;
+    }
+
+    .form{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:25px;
+    }
+
+    .form input{
+      padding:18px;
+      border:2px solid #ddd;
+      border-radius:5px;
+      font-size:20px;
+      outline:none;
+    }
+
+    .btn-box{
+      grid-column:span 2;
+      text-align:right;
+      margin-top:30px;
+    }
+
+    .register-btn{
+      padding:15px 60px;
+      border:none;
+      border-radius:30px;
+      background:#0066d6;
+      color:white;
+      font-size:22px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left">
+
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+      <h1>Welcome</h1>
+
+      <p>
+        Please fill all the details carefully.
+        This form can change your life.
+      </p>
+
+      <button>Check Form</button>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right">
+
+      <h2>Apply for Web Developer Post</h2>
+
+      <div class="form">
+
+        <input type="text" placeholder="Enter your name *">
+
+        <input type="text" placeholder="Enter your qualification *">
+
+        <input type="text" placeholder="Enter mobile number *">
+
+        <input type="email" placeholder="Enter email id *">
+
+        <input type="text" placeholder="Any references *">
+
+        <input type="text" placeholder="Web Developer">
+
+        <div class="btn-box">
+          <button class="register-btn">Register</button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

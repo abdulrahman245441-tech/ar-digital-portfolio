@@ -1,0 +1,39 @@
+<html>
+<head>
+    <title>My JavaScript Text Page</title>
+
+    <script>
+        function showMessage()
+        {
+            alert("Pakistan Zindabad");
+        }
+
+        function bulbOn()
+        {
+            document.getElementById("bulb").src =
+            "image/bulb1.webp";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>My JavaScript Text Page</h1>
+
+    <p>Pakistan Is My country</p>
+
+    <!-- Button -->
+    <button onclick="showMessage()">Click me</button>
+
+    <br><br>
+
+    <!-- Bulb Image -->
+    <img id="bulb" src="image/bulb1.webp" width="100">
+
+    <br><br>
+
+    <!-- ON Button -->
+    <button onclick="bulbOn()">ON</button>
+
+</body>
+</html>

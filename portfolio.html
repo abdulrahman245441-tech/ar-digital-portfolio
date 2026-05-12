@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Rahman Portfolio</title>
+<style>
+body { margin:0; font-family: Arial; background:#0f172a; color:white; }
+header { display:flex; justify-content:space-between; padding:20px; background:#020617; }
+nav a { color:white; margin:0 10px; text-decoration:none; }
+.hero { text-align:center; padding:80px 20px; }
+.hero h1 { font-size:50px; }
+.btn { padding:10px 20px; background:#38bdf8; border:none; margin:10px; cursor:pointer; }
+section { padding:50px 20px; }
+.skills div { margin:10px 0; }
+.bar { height:10px; background:#334155; }
+.fill { height:10px; background:#38bdf8; }
+.projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.card { background:#1e293b; padding:20px; border-radius:10px; }
+footer { text-align:center; padding:20px; background:#020617; }
+</style>
+</head>
+<body>
+
+<header>
+<h2>Abdul Rahman</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#">aboutAbout</a>
+<a href="#">Skills</a>
+<a href="#">Works</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Hi, I'm Abdul Rahman</h1>
+<p>Web Designer</p>
+<p>I craft clean, responsive websites.</p>
+<button class="btn">Hire Me</button>
+<button class="btn">See My Work</button>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Abdul Rahman - BSIT Student & Web Developer</p>
+</section>
+
+<section id="skills" class="skills">
+<h2>My Skills</h2>
+<div>Graphic Designer 85%<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div>Web Development& Wordpress 80%<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<div>AI Skill 70%<div class="bar"><div class="fill" style="width:70%"></div></div></div>
+<div>Cyber Security 65%<div class="bar"><div class="fill" style="width:65%"></div></div></div>
+<div>C++ 70%<div class="bar"><div class="fill" style="width:70%"></div></div></div>
+<div>Html 50%<div class="bar"><div class="fill" style="width:50%"></div></div></div>
+<div>CSS 50%<div class="bar"><div class="fill" style="width:50%"></div></div></div>
+<div>JavaScript 50%<div class="bar"><div class="fill" style="width:50%"></div></div></div>
+</section>
+
+<section id="work">
+<h2>My Works</h2>
+<div class="projects">
+<div class="card">Fiverr</div>
+<div class="card">Upwork</div>
+<div class="card">Indeed</div>
+<div class="card">Rozee.pk</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: abdulrahman2454441@gmail.com</p>
+<form onsubmit="sendMsg(event)">
+<input type="text" placeholder="Name" required><br><br>
+<input type="email" placeholder="Email" required><br><br>
+<textarea placeholder="Message"></textarea><br><br>
+<button class="btn">Send</button>
+</form>
+<p id="msg"></p>
+</section>
+
+<footer>
+<p>© 2025 Abdul Rahman</p>
+</footer>
+
+<script>
+function sendMsg(e){
+ e.preventDefault();
+ document.getElementById('msg').innerText = 'Message sent successfully!';
+}
+</script>
+
+</body>
+</html>

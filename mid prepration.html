@@ -1,0 +1,170 @@
+<html>
+    <head>
+        <title> I love you </title>
+    </head>
+
+    <body>
+        <h1> Welcome to my love story </h1>
+
+        <h2> My name is Abdul Rahman </h2>
+
+        <h3> My crush name is unknown </h3>
+
+        <h4> My favorite game is unknown </h4>
+
+        <p> 
+            My crush is beautiful girl in the word. I love her. She is my age. She eat Mango 
+            and same friut.
+        </p>
+        <ol>
+            <li> Intro  my crush </li>
+            <li> age </li>
+            <li> about </li>
+        </ol>
+
+        <ul>
+            <li> So Beautiful </li>
+            <li> 19 </li>
+            <li> She is very intelligent </li>
+        </ul>
+        <hr>
+        
+        <table cellpadding="5" cellspacing="5" border="10" align="center" bgcolor="blue"
+        width="80" height="10" bordercolor="red" bordercolordark="green" bordercolorlight="yellow"> 
+            <tr>
+                <th> Name </th>
+                <th> Age </th>
+                <th> Playing Game </th>
+                <th> Degree </th>
+                <th> University </th>
+                <th> My Crush </th>
+            </tr>
+
+            <tr>
+                <td> Abdul Rahman </td>
+                <td> 19 year 5 month </td>
+                <td> Football </td>
+                <td> BS(IT) </td>
+                <td> GCUF </td>
+                <td> Syeda Aliza </td>                
+            </tr>
+
+            <tr>
+                <td> Syeda Aliza </td>
+                <td> 19 year 5 month </td>
+                <td> Ankh Macholi </td>
+                <td> BS(SE) </td>
+                <td> Comsat </td>
+                <td> Abdul Rahman </td>
+            </tr>
+        </table>
+
+        <a href="https://www.fiverr.com/users/abdulrahmanroy3/seller_dashboard" style="color:
+        aquamarine"> visit fiverr </a>
+        <form action="submit.php" method="post">
+            <fieldset>
+                <legend> User Information </legend>
+            <label for="Fname"> First Name </label>
+            <input type="text" id="Fname" name="Fname" placeholder="Enter your First Name">
+            <br>
+            <label for="Lname"> Last Name </label>
+            <input type="text" id="Lname" name="Lname" placeholder="Enter your Last Name">
+            <br>
+            <label for="email"> Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your Email">
+            <br>
+            <label for="password"> Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your Password">
+            <br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            </fieldset>
+        </form>
+
+        <div>
+                <img src="image/pic.png" alt="My Crush" width="500" height="600">
+        </div>
+        
+        <div> 
+            <h1> My Crush </h1>
+            <p> My crush is very beautiful </p>
+        </div>
+
+        <div>
+            <h1> My Crush </h1>
+            <p> My crush is playing Ankh Macholi </p>
+        </div>
+
+        <div>
+            <button type="button" onclick="alert('I love you')"> Click Me </button>
+            <button type="button" onclick="alert('I miss you')"> Click Me </button>
+        </div>
+
+        <button type="button" onclick="alert('I want to meet you')"> Click Me </button>
+
+        <img id="bulb" src="image/bulb2.webp" width="100">
+        <br>
+        <button onclick="bulbon()">ON</button>
+        <button onclick="bulboff()">OFF</button>
+        <h2>Calculator</h2>
+
+       <input type="number" id="num1" placeholder="Enter first number">
+       <input type="number" id="num2" placeholder="Enter second number">
+       <br>
+
+       <button type="button" onclick="add()">Add</button>
+       <button type="button" onclick="sub()">Sub</button>
+       <button type="button" onclick="mul()">Mul</button>
+       <button type="button" onclick="div()">Div</button>
+       <button type="button" onclick="mode()">Mod</button>
+
+       <p id="result"></p>
+        <script>
+            function showmessage(msg)
+            {
+                alert(msg);
+                <button onclick="showmessage('I love you')">Click Me</button>
+            }
+
+            function bulbon()
+            {
+                document.getElementById("bulb"). src="image/bulb1.webp";
+            }
+            function bulboff()
+            {
+                document.getElementById("bulb"). src="image/bulb2.webp";
+            }
+            function add()
+            {
+                let a =  Number(document.getElementById("num1"). value);
+                let b = Number(document.getElementById("num2"). value);
+                document.getElementById("result").innerHTML="Result: "+(a + b); 
+            }
+            function sub()
+            {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2"). value);
+                document.getElementById("result").innerHTML = "Result: " +(a - b)
+            }
+            function mul()
+            {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2"). value);
+                document.getElementById("result").innerHTML = "Result: " +(a * b)
+            }
+            function div()
+            {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2"). value);
+                document.getElementById("result").innerHTML = "Result: " +(a / b)
+            }
+            function mode()
+            {
+                let a = Number(document.getElementById("num1").value);
+                let b = Number(document.getElementById("num2"). value);
+                document.getElementById("result").innerHTML = "Result: " +(a % b)
+            }
+            
+        </script>
+    </body>
+</html>    
